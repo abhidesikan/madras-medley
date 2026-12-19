@@ -16,7 +16,7 @@ I particularly liked the chapters on the role of luck and risk that explored hum
 
 The author ends with a recap of the US economy since the 1950s and why the US consumer thinks the way they do, starting from post-WWII all the way until post-2008 recession America. The ubiquitous nature of this book makes it a worthwhile read for anyone at any age/stage of their financial journey, and helps them think and make decisions on money maybe a tad differently.
 
-![psychology-of-money](https://m.media-amazon.com/images/I/81gC3mdNi5L.jpg)
+![psychology-of-money](https://m.media-amazon.com/images/I/81gC3mdNi5L._SL500_.jpg)
 
 &nbsp;&nbsp;
 
